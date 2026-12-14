@@ -14,7 +14,7 @@
 		"cf-typegen": "wrangler types"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.8.1",
+		"@cloudflare/vitest-plugin": "^1.11.3",
 		"@vitest/coverage-istanbul": "~5.1.0",
 		"prettier": "^3.10.2",
 		"typescript": "^7.0.2",
