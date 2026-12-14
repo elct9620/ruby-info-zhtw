@@ -23,7 +23,7 @@
 	},
 	"dependencies": {
 		"@ai-sdk/openai": "^4.0.129",
-		"@hono/oauth-providers": "^0.9.0",
+		"@hono/oauth-providers": "^0.9.1",
 		"@langfuse/otel": "^6.2.0",
 		"@langfuse/vercel-ai-sdk": "^6.1.1",
 		"@opentelemetry/api": "^1.9.1",
