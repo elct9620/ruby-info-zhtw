@@ -13,9 +13,10 @@ updates:
         patterns:
           - 'ai'
           - '@ai-sdk/*'
-      langfuse:
+      telemetry:
         patterns:
           - '@langfuse/*'
+          - '@opentelemetry/*'
 
   - package-ecosystem: 'github-actions'
     directory: '/'
